@@ -2,12 +2,12 @@
  "task": 0,
  "year_i": 0,
  "kind_i": 0,
- "n": 401,
- "misses": 4,
+ "n": 787,
+ "misses": 6,
  "done_tasks": [],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 724,
+ "cycle_reqs": 1342,
  "blocked_runs": 0,
  "disc": 1
 }
