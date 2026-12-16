@@ -2,15 +2,15 @@
  "task": 0,
  "year_i": 2,
  "kind_i": 1,
- "n": 9,
+ "n": 637,
  "misses": 0,
  "done_tasks": [],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 598,
  "blocked_runs": 0,
  "disc": 1,
- "pause_until": 1797443687.1365218,
+ "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
    "2020": {
