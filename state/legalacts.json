@@ -1,13 +1,13 @@
 {
  "task": 0,
  "year_i": 0,
- "kind_i": 0,
- "n": 1115,
- "misses": 2,
+ "kind_i": 1,
+ "n": 621,
+ "misses": 12,
  "done_tasks": [],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 420,
+ "cycle_reqs": 1031,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0
