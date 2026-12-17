@@ -98,7 +98,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_madan",
@@ -123,7 +124,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_kula",
@@ -148,7 +150,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_zlatograd",
@@ -173,7 +176,8 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  },
  {
   "court": "rs_malko_tarnovo",
@@ -198,6 +202,7 @@
     "АНД",
     "ЧАНД"
    ]
-  }
+  },
+  "only_decisions": true
  }
 ]
