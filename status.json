@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-17 10:21 UTC",
+ "updated": "2026-12-17 10:31 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
    "label": "АдмС Плевен",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 4010,
    "other": 2185
@@ -17,10 +17,10 @@
    "label": "АдмС Кърджали",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 07 № 118",
+   "decisions": 76,
+   "other": 40
   },
   {
    "court": "adms_gabrovo",
