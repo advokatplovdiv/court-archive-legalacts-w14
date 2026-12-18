@@ -1,17 +1,23 @@
 {
- "task": 3,
- "year_i": 6,
+ "task": 4,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_pleven",
   "adms_kardzhali",
-  "adms_gabrovo"
+  "adms_gabrovo",
+  "adms_razgrad"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 641,
+ "cycle_reqs": 865,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
