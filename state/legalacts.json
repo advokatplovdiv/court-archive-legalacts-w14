@@ -1,6 +1,6 @@
 {
- "task": 4,
- "year_i": 6,
+ "task": 5,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -8,11 +8,17 @@
   "adms_pleven",
   "adms_kardzhali",
   "adms_gabrovo",
-  "adms_razgrad"
+  "adms_razgrad",
+  "rs_devin"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 866,
+ "cycle_reqs": 1301,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -177,36 +183,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2020,
-   "01"
-  ],
-  [
-   2020,
-   "02"
-  ],
-  [
-   2019,
-   "01"
-  ],
-  [
-   2019,
-   "02"
-  ],
-  [
-   2018,
-   "01"
-  ],
-  [
-   2018,
-   "02"
-  ],
-  [
-   2017,
-   "01"
-  ]
- ],
- "vi": 7
+ }
 }
