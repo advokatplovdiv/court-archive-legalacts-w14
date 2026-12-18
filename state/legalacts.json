@@ -1,9 +1,9 @@
 {
  "task": 5,
  "year_i": 1,
- "kind_i": 0,
- "n": 245,
- "misses": 4,
+ "kind_i": 1,
+ "n": 4,
+ "misses": 0,
  "done_tasks": [
   "adms_pleven",
   "adms_kardzhali",
@@ -13,7 +13,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 404,
+ "cycle_reqs": 1001,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
