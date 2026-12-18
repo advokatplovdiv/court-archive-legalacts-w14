@@ -9,12 +9,7 @@
   "adms_kardzhali",
   "adms_gabrovo"
  ],
- "gapq": [
-  [
-   3,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1084,
  "blocked_runs": 0,
@@ -112,6 +107,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "adms_razgrad": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
