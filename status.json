@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-18 02:08 UTC",
+ "updated": "2026-12-18 02:38 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -27,7 +27,7 @@
    "label": "АдмС Габрово",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1400,
    "other": 504
@@ -37,10 +37,10 @@
    "label": "АдмС Разград",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 06 № 97",
+   "decisions": 118,
+   "other": 60
   },
   {
    "court": "rs_devin",
