@@ -1,6 +1,6 @@
 {
  "task": 4,
- "year_i": 2,
+ "year_i": 3,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -10,9 +10,14 @@
   "adms_gabrovo",
   "adms_razgrad"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2018
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1089,
+ "cycle_reqs": 1313,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
