@@ -1,20 +1,25 @@
 {
  "task": 4,
- "year_i": 4,
- "kind_i": 1,
- "n": 96,
- "misses": 3,
+ "year_i": 5,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_pleven",
   "adms_kardzhali",
   "adms_gabrovo",
   "adms_razgrad"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2016
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 426,
+ "cycle_reqs": 1092,
  "blocked_runs": 0,
- "disc": 1,
+ "disc": 0,
  "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
