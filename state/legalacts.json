@@ -12,12 +12,7 @@
   "rs_devin",
   "rs_madan"
  ],
- "gapq": [
-  [
-   6,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 628,
  "blocked_runs": 0,
@@ -211,6 +206,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "rs_kula": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
