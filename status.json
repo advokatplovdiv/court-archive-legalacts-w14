@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-19 01:46 UTC",
+ "updated": "2026-12-19 01:53 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -57,7 +57,7 @@
    "label": "РС Мадан",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 494,
    "other": 0
@@ -67,9 +67,9 @@
    "label": "РС Кула",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 112",
+   "decisions": 40,
    "other": 0
   },
   {
