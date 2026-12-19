@@ -15,7 +15,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 478,
+ "cycle_reqs": 702,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -276,5 +276,16 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2020,
+   "01"
+  ],
+  [
+   2020,
+   "02"
+  ]
+ ],
+ "vi": 2
 }
