@@ -11,9 +11,14 @@
   "adms_razgrad",
   "rs_devin"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2015
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 446,
+ "cycle_reqs": 1244,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -210,5 +215,16 @@
     "acts": 0
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2020,
+   "02"
+  ],
+  [
+   2015,
+   "02"
+  ]
+ ],
+ "vi": 2
 }
