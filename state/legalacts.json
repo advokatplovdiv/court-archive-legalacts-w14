@@ -11,12 +11,7 @@
   "adms_razgrad",
   "rs_devin"
  ],
- "gapq": [
-  [
-   5,
-   2015
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1244,
  "blocked_runs": 0,
