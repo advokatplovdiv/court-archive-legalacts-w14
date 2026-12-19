@@ -1,8 +1,8 @@
 {
  "task": 8,
  "year_i": 1,
- "kind_i": 0,
- "n": 225,
+ "kind_i": 1,
+ "n": 83,
  "misses": 0,
  "done_tasks": [
   "adms_pleven",
@@ -16,7 +16,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 515,
+ "cycle_reqs": 1140,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
