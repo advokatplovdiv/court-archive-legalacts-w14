@@ -1,9 +1,9 @@
 {
  "task": 8,
- "year_i": 1,
- "kind_i": 1,
- "n": 209,
- "misses": 85,
+ "year_i": 2,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_pleven",
   "adms_kardzhali",
@@ -14,12 +14,17 @@
   "rs_kula",
   "rs_zlatograd"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2019
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 130,
  "blocked_runs": 0,
- "disc": 1,
- "pause_until": 1797714658.9263344,
+ "disc": 0,
+ "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
    "2020": {
