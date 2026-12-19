@@ -1,6 +1,6 @@
 {
- "task": 7,
- "year_i": 6,
+ "task": 8,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -11,11 +11,17 @@
   "adms_razgrad",
   "rs_devin",
   "rs_madan",
-  "rs_kula"
+  "rs_kula",
+  "rs_zlatograd"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   8,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 702,
+ "cycle_reqs": 1394,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -276,16 +282,5 @@
     "acts": 0
    }
   }
- },
- "vlist": [
-  [
-   2020,
-   "01"
-  ],
-  [
-   2020,
-   "02"
-  ]
- ],
- "vi": 2
+ }
 }
