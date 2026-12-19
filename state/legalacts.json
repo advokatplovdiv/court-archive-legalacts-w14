@@ -1,6 +1,6 @@
 {
- "task": 6,
- "year_i": 6,
+ "task": 7,
+ "year_i": 1,
  "kind_i": 0,
  "n": 1,
  "misses": 0,
@@ -10,11 +10,17 @@
   "adms_gabrovo",
   "adms_razgrad",
   "rs_devin",
-  "rs_madan"
+  "rs_madan",
+  "rs_kula"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   7,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 218,
+ "cycle_reqs": 442,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
