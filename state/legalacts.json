@@ -2,8 +2,8 @@
  "task": 6,
  "year_i": 1,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 276,
+ "misses": 7,
  "done_tasks": [
   "adms_pleven",
   "adms_kardzhali",
@@ -14,9 +14,9 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 628,
+ "cycle_reqs": 1195,
  "blocked_runs": 0,
- "disc": 0,
+ "disc": 1,
  "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
