@@ -1,7 +1,7 @@
 {
  "task": 7,
  "year_i": 1,
- "kind_i": 0,
+ "kind_i": 1,
  "n": 1,
  "misses": 0,
  "done_tasks": [
@@ -15,7 +15,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 442,
+ "cycle_reqs": 1260,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
