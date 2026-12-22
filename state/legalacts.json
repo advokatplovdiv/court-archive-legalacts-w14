@@ -18,7 +18,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 636,
+ "cycle_reqs": 1222,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -350,7 +350,7 @@
     "acts": 15
    },
    "2012": {
-    "probed": 165,
+    "probed": 323,
     "found_cases": 7,
     "acts": 8
    },
@@ -365,5 +365,12 @@
     "acts": 2
    }
   }
- }
+ },
+ "vlist": [
+  [
+   2012,
+   "01"
+  ]
+ ],
+ "vi": 1
 }
