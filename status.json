@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-22 17:43 UTC",
+ "updated": "2026-12-22 18:13 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -108,9 +108,9 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2010 вид 09 № 255",
-   "decisions": 1124,
-   "other": 385
+   "at": "",
+   "decisions": 1140,
+   "other": 389
   },
   {
    "court": "os_yambol",
