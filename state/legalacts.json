@@ -17,14 +17,9 @@
   "as_burgas",
   "os_silistra"
  ],
- "gapq": [
-  [
-   11,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 971,
+ "cycle_reqs": 1122,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -369,6 +364,13 @@
     "probed": 345,
     "found_cases": 2,
     "acts": 2
+   }
+  },
+  "os_yambol": {
+   "2014": {
+    "probed": 48,
+    "found_cases": 3,
+    "acts": 3
    }
   }
  }
