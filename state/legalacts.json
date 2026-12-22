@@ -1,9 +1,9 @@
 {
  "task": 9,
- "year_i": 4,
+ "year_i": 5,
  "kind_i": 0,
- "n": 336,
- "misses": 40,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "adms_pleven",
   "adms_kardzhali",
@@ -15,11 +15,16 @@
   "rs_zlatograd",
   "rs_malko_tarnovo"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   9,
+   2010
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 0,
- "blocked_runs": 1,
- "disc": 1,
+ "cycle_reqs": 149,
+ "blocked_runs": 0,
+ "disc": 0,
  "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
