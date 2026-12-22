@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-22 19:59 UTC",
+ "updated": "2026-12-22 20:07 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -107,7 +107,7 @@
    "label": "ОС Силистра",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 1142,
    "other": 389
@@ -117,10 +117,10 @@
    "label": "ОС Ямбол",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 05 № 79",
+   "decisions": 36,
+   "other": 26
   },
   {
    "court": "os_sofia_oblast",
