@@ -15,12 +15,7 @@
   "rs_zlatograd",
   "rs_malko_tarnovo"
  ],
- "gapq": [
-  [
-   9,
-   2012
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 707,
  "blocked_runs": 0,
@@ -322,6 +317,11 @@
     "acts": 0
    },
    "2013": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2012": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
