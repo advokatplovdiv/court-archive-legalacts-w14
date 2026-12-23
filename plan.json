@@ -294,25 +294,6 @@
   }
  },
  {
-  "court": "adms_dobrich",
-  "label": "АдмС Добрич",
-  "code": "AD710",
-  "phase": 1,
-  "kinds": [
-   "07",
-   "06"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 846
- },
- {
   "court": "adms_pazardzhik",
   "label": "АдмС Пазарджик",
   "code": "AD715",
