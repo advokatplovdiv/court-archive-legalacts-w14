@@ -1,8 +1,8 @@
 {
  "task": 11,
- "year_i": 1,
- "kind_i": 2,
- "n": 37,
+ "year_i": 2,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_pleven",
@@ -17,11 +17,16 @@
   "as_burgas",
   "os_silistra"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2013
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 430,
+ "cycle_reqs": 1148,
  "blocked_runs": 0,
- "disc": 1,
+ "disc": 0,
  "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
