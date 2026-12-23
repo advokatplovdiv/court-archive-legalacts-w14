@@ -25,10 +25,10 @@
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 456,
  "blocked_runs": 0,
  "disc": 0,
- "pause_until": 1798041988.9739943,
+ "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
    "2020": {
@@ -401,9 +401,9 @@
   },
   "os_sofia_oblast": {
    "2014": {
-    "probed": 41,
-    "found_cases": 0,
-    "acts": 0
+    "probed": 193,
+    "found_cases": 2,
+    "acts": 2
    }
   }
  },
@@ -1797,5 +1797,5 @@
    210
   ]
  ],
- "gi": 41
+ "gi": 193
 }
