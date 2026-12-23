@@ -17,14 +17,9 @@
   "as_burgas",
   "os_silistra"
  ],
- "gapq": [
-  [
-   11,
-   2013
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 1148,
+ "cycle_reqs": 1366,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -376,6 +371,11 @@
     "probed": 48,
     "found_cases": 3,
     "acts": 3
+   },
+   "2013": {
+    "probed": 72,
+    "found_cases": 7,
+    "acts": 7
    }
   }
  }
