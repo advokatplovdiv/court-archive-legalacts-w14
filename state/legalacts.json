@@ -18,14 +18,9 @@
   "os_silistra",
   "os_yambol"
  ],
- "gapq": [
-  [
-   12,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
- "cycle_reqs": 619,
+ "cycle_reqs": 745,
  "blocked_runs": 0,
  "disc": 0,
  "pause_until": 0,
@@ -419,6 +414,11 @@
     "probed": 346,
     "found_cases": 21,
     "acts": 21
+   },
+   "2010": {
+    "probed": 35,
+    "found_cases": 6,
+    "acts": 6
    }
   }
  }
