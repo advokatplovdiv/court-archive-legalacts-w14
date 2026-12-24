@@ -25,10 +25,10 @@
   ]
  ],
  "gapv": 1,
- "cycle_reqs": 1128,
+ "cycle_reqs": 1400,
  "blocked_runs": 0,
  "disc": 0,
- "pause_until": 0,
+ "pause_until": 1798093788.792039,
  "gapstats": {
   "adms_pleven": {
    "2020": {
@@ -411,9 +411,9 @@
     "acts": 9
    },
    "2012": {
-    "probed": 205,
-    "found_cases": 3,
-    "acts": 3
+    "probed": 297,
+    "found_cases": 5,
+    "acts": 5
    }
   }
  },
@@ -1787,5 +1787,5 @@
    199
   ]
  ],
- "gi": 205
+ "gi": 297
 }
