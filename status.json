@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-24 21:33 UTC",
+ "updated": "2026-12-24 21:38 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -127,7 +127,7 @@
    "label": "ОС София-област",
    "phase": 2,
    "years": "2014-2010",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 2891,
    "other": 1519
@@ -137,10 +137,10 @@
    "label": "АдмС Пазарджик",
    "phase": 2,
    "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2014 вид 07 № 35",
+   "decisions": 10,
+   "other": 3
   },
   {
    "court": "adms_vidin",
