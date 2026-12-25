@@ -1,8 +1,8 @@
 {
  "task": 13,
- "year_i": 2,
- "kind_i": 1,
- "n": 623,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_pleven",
@@ -19,12 +19,17 @@
   "os_yambol",
   "os_sofia_oblast"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   13,
+   2012
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 674,
  "blocked_runs": 0,
- "disc": 1,
- "pause_until": 1798200524.0316157,
+ "disc": 0,
+ "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
    "2020": {
