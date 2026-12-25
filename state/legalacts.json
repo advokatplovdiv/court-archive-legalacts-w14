@@ -19,12 +19,7 @@
   "os_yambol",
   "os_sofia_oblast"
  ],
- "gapq": [
-  [
-   13,
-   2014
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 1348,
  "blocked_runs": 0,
@@ -425,6 +420,13 @@
     "probed": 64,
     "found_cases": 6,
     "acts": 6
+   }
+  },
+  "adms_pazardzhik": {
+   "2014": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
    }
   }
  }
