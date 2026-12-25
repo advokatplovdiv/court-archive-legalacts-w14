@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-25 21:28 UTC",
+ "updated": "2026-12-25 21:58 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -148,9 +148,19 @@
    "phase": 2,
    "years": "2014-2010",
    "state": "върви",
-   "at": "2013 вид 07 № 218",
-   "decisions": 336,
-   "other": 191
+   "at": "2013 вид 06 № 240",
+   "decisions": 399,
+   "other": 192
+  },
+  {
+   "court": "rs_plovdiv",
+   "label": "РС Пловдив",
+   "phase": 1,
+   "years": "2012-2012",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
   },
   {
    "court": "adms_razgrad",
@@ -161,6 +171,46 @@
    "at": "",
    "decisions": 851,
    "other": 420
+  },
+  {
+   "court": "rs_montana",
+   "label": "РС Монтана",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_gorna_oryahovitsa",
+   "label": "РС Горна Оряховица",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_targovishte",
+   "label": "РС Търговище",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
+  },
+  {
+   "court": "rs_samokov",
+   "label": "РС Самоков",
+   "phase": 1,
+   "years": "2020-2015",
+   "state": "чака",
+   "at": "",
+   "decisions": 0,
+   "other": 0
   }
  ]
 }
