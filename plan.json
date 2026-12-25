@@ -330,6 +330,29 @@
   "size_2021": 599
  },
  {
+  "court": "rs_plovdiv",
+  "code": "RC533",
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2012
+  ],
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "label": "РС Пловдив",
+  "phase": 1,
+  "act_kinds": [
+   "Решение",
+   "Определение"
+  ]
+ },
+ {
   "court": "adms_razgrad",
   "label": "АдмС Разград",
   "code": "AD719",
@@ -346,5 +369,109 @@
    2010
   ],
   "size_2021": 577
+ },
+ {
+  "court": "rs_montana",
+  "label": "РС Монтана",
+  "code": "RC163",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 5044,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_gorna_oryahovitsa",
+  "label": "РС Горна Оряховица",
+  "code": "RC412",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 3670,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_targovishte",
+  "label": "РС Търговище",
+  "code": "RC353",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 3200,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
+ },
+ {
+  "court": "rs_samokov",
+  "label": "РС Самоков",
+  "code": "RC187",
+  "phase": 1,
+  "kinds": [
+   "01",
+   "02"
+  ],
+  "case_years": [
+   2020,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015
+  ],
+  "size_2021": 2621,
+  "only_case_kinds": {
+   "02": [
+    "АНД",
+    "ЧАНД"
+   ]
+  },
+  "only_decisions": true
  }
 ]
