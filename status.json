@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-26 15:22 UTC",
+ "updated": "2026-12-26 15:52 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -158,9 +158,9 @@
    "phase": 1,
    "years": "2012-2012",
    "state": "върви",
-   "at": "2012 вид 02 № 4518",
-   "decisions": 1311,
-   "other": 36
+   "at": "2012 вид 02 № 4807",
+   "decisions": 1372,
+   "other": 38
   },
   {
    "court": "adms_razgrad",
