@@ -1,9 +1,9 @@
 {
- "task": 15,
- "year_i": 1,
+ "task": 16,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 160,
+ "misses": 7,
  "done_tasks": [
   "adms_pleven",
   "adms_kardzhali",
@@ -19,13 +19,14 @@
   "os_yambol",
   "os_sofia_oblast",
   "adms_pazardzhik",
-  "adms_vidin"
+  "adms_vidin",
+  "rs_plovdiv"
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 574,
+ "cycle_reqs": 1115,
  "blocked_runs": 0,
- "disc": 0,
+ "disc": 1,
  "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
