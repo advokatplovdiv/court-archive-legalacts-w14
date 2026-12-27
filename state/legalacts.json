@@ -1,8 +1,8 @@
 {
  "task": 17,
- "year_i": 0,
- "kind_i": 1,
- "n": 1611,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "adms_pleven",
@@ -23,12 +23,17 @@
   "rs_plovdiv",
   "adms_razgrad"
  ],
- "gapq": [],
+ "gapq": [
+  [
+   17,
+   2020
+  ]
+ ],
  "gapv": 1,
- "cycle_reqs": 1400,
+ "cycle_reqs": 213,
  "blocked_runs": 0,
- "disc": 1,
- "pause_until": 1798377321.833223,
+ "disc": 0,
+ "pause_until": 0,
  "gapstats": {
   "adms_pleven": {
    "2020": {
