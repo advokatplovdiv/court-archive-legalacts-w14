@@ -23,12 +23,7 @@
   "rs_plovdiv",
   "adms_razgrad"
  ],
- "gapq": [
-  [
-   17,
-   2020
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 213,
  "blocked_runs": 0,
@@ -512,6 +507,13 @@
   },
   "rs_plovdiv": {
    "2012": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "rs_montana": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
