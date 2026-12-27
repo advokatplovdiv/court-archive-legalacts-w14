@@ -22,12 +22,7 @@
   "adms_vidin",
   "rs_plovdiv"
  ],
- "gapq": [
-  [
-   16,
-   2010
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 551,
  "blocked_runs": 0,
@@ -177,6 +172,11 @@
     "acts": 0
    },
    "2011": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2010": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
