@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-29 19:37 UTC",
+ "updated": "2026-12-29 20:07 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -177,7 +177,7 @@
    "label": "РС Монтана",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 4034,
    "other": 0
@@ -187,9 +187,9 @@
    "label": "РС Горна Оряховица",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 426",
+   "decisions": 74,
    "other": 0
   },
   {
