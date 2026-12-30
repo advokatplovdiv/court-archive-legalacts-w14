@@ -2,7 +2,7 @@
  "task": 18,
  "year_i": 1,
  "kind_i": 0,
- "n": 1100,
+ "n": 1330,
  "misses": 0,
  "done_tasks": [
   "adms_pleven",
@@ -26,7 +26,7 @@
  ],
  "gapq": [],
  "gapv": 1,
- "cycle_reqs": 405,
+ "cycle_reqs": 899,
  "blocked_runs": 0,
  "disc": 1,
  "pause_until": 0,
