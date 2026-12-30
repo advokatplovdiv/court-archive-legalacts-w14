@@ -24,12 +24,7 @@
   "adms_razgrad",
   "rs_montana"
  ],
- "gapq": [
-  [
-   18,
-   2019
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 4,
  "blocked_runs": 0,
@@ -552,6 +547,11 @@
   },
   "rs_gorna_oryahovitsa": {
    "2020": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2019": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
