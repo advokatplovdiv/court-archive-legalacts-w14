@@ -24,12 +24,7 @@
   "adms_razgrad",
   "rs_montana"
  ],
- "gapq": [
-  [
-   18,
-   2017
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 413,
  "blocked_runs": 0,
@@ -562,6 +557,11 @@
     "acts": 0
    },
    "2018": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2017": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
