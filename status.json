@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w14",
- "updated": "2026-12-31 18:37 UTC",
+ "updated": "2026-12-31 18:48 UTC",
  "tasks": [
   {
    "court": "adms_pleven",
@@ -187,7 +187,7 @@
    "label": "РС Горна Оряховица",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 4119,
    "other": 0
@@ -197,9 +197,9 @@
    "label": "РС Търговище",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 139",
+   "decisions": 29,
    "other": 0
   },
   {
