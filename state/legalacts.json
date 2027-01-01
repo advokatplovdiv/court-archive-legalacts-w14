@@ -25,12 +25,7 @@
   "rs_montana",
   "rs_gorna_oryahovitsa"
  ],
- "gapq": [
-  [
-   19,
-   2018
-  ]
- ],
+ "gapq": [],
  "gapv": 1,
  "cycle_reqs": 612,
  "blocked_runs": 0,
@@ -590,6 +585,11 @@
     "acts": 0
    },
    "2019": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2018": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
